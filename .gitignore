@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+# Local/runtime files
+*.log
+Thumbs.db
+.DS_Store
+
+# IDE and OS metadata
+.vscode/
+.idea/
+
+# Temporary uploads/cache
+uploads/
+cache/
